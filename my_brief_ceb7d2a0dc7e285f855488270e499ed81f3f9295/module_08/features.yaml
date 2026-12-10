@@ -1,0 +1,30 @@
+- so_that: I get unstuck fast instead of losing three hours
+  as_a: Second year student, works part time
+  headline: Quick Exercise Help
+  i_want: to ask for help on one exercise
+  value_why: Provides immediate help, reduces hours lost, but privacy risk.
+  business_value: 65
+  tech_note: >-
+    comment: Simple request form, capture exercise details.; advice: Validate
+    input length, allow screenshot upload.; risk: Privacy issues if exercise
+    content is sensitive.
+- so_that: I get help tonight, not days later
+  as_a: Second year student, works part time
+  headline: AI Buddy Matching
+  i_want: 🤖 the AI to match me with a buddy who passed the course
+  value_why: Enables same‑night support, scales matches, risk of algorithm bias.
+  business_value: 75
+  tech_note: >-
+    comment: AI matches based on completed courses and availability.; advice:
+    Store timestamps, limit nightly matches to avoid overload.; risk: Algorithm
+    bias could favor certain students, causing unfair matches.
+- so_that: I learn with someone I trust, for less than a tutor
+  as_a: Second year student, works part time
+  headline: Buddy Rating System
+  i_want: 👤 I rate my buddy after the session, so the next match fits better
+  value_why: Builds trust through feedback, improves future matches, moderation needed.
+  business_value: 55
+  tech_note: >-
+    comment: Rating after session feeds into future matching algorithm.; advice:
+    Use 5-star scale, require optional comment for context.; risk: Low ratings
+    may discourage tutors, need moderation.
